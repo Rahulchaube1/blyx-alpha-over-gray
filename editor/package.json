@@ -1,0 +1,28 @@
+{
+  "name": "blyx-alpha-over-gray",
+  "displayName": "Alpha Over Gray for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/alpha_over_gray.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-alpha-over-gray.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

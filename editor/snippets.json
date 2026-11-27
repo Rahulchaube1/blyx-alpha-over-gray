@@ -1,0 +1,12 @@
+{
+  "alpha_over_gray": {
+    "prefix": "alpha_over_gray",
+    "body": "alpha_over_gray(${1:foreground}, ${2:background}, ${3:alpha})",
+    "description": "Alpha Over Gray \u00b7 Composite one straight-alpha grayscale sample over an opaque background with nearest byte rounding."
+  },
+  "Import alpha_over_gray": {
+    "prefix": "use_alpha_over_gray",
+    "body": "use vendor::alpha_over_gray::alpha_over_gray;",
+    "description": "Import the installed Alpha Over Gray module"
+  }
+}
